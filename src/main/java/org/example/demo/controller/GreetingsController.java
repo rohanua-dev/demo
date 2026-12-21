@@ -1,8 +1,8 @@
 package org.example.demo.controller;
 
-import org.example.demo.dto.GreetingDto;
-import org.example.demo.dto.Response;
-import org.example.demo.entity.Greetings;
+//import org.example.demo.dto.GreetingDto;
+//import org.example.demo.dto.Response;
+//import org.example.demo.entity.Greetings;
 import org.example.demo.service.GreetingService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
@@ -18,16 +18,16 @@ public class GreetingsController {
 
     @Autowired
     private GreetingService greetingService;
-
-    @PutMapping("/greet")
-    public ResponseEntity<Response> save(@RequestBody GreetingDto greetingDto) {
-        return greetingService.save(greetingDto);
-    }
-
-    @GetMapping("/greetings")
-    public ResponseEntity<List<GreetingDto>> getAll() {
-        return greetingService.getAll();
-    }
+//
+//    @PutMapping("/greet")
+//    public ResponseEntity<Response> save(@RequestBody GreetingDto greetingDto) {
+//        return greetingService.save(greetingDto);
+//    }
+//
+//    @GetMapping("/greetings")
+//    public ResponseEntity<List<GreetingDto>> getAll() {
+//        return greetingService.getAll();
+//    }
 
     @GetMapping("/tharun")
     public String responseToTharun() {
